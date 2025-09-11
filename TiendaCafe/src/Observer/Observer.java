@@ -1,7 +1,4 @@
-/*
- * Plantilla generada automáticamente por NetBeans para definir la licencia.
- * Puedes reemplazar o eliminar este bloque según tu proyecto.
- */
+
 package Observer; // Indica que esta interfaz pertenece al paquete Observer
 
 /**
@@ -37,3 +34,4 @@ public interface Observer {
      */
     String returnName();
 }
+

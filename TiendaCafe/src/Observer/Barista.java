@@ -1,7 +1,4 @@
-/*
- * Plantilla generada automáticamente por NetBeans para la licencia.
- * Puedes modificar o eliminar este bloque según tu proyecto.
- */
+
 package Observer;
 
 /**
@@ -92,4 +89,9 @@ public class Barista implements Observer {
         System.out.println("Coffee Type: " + coffeeType);
         System.out.println("Tasting Notes: " + tastingNotes);
         System.out.println("Origin Place: " + originPlace);
-        System.out.println("Crop Height: " + cropHe
+        System.out.println("Crop Height: " + cropHeight + " masl");
+        System.out.println("Producer Name: " + producerName);
+        System.out.println("Quantity Avaliable: " + quantityAvailable + " lbs");
+        System.out.println("_____________________________________________");
+    }
+}
